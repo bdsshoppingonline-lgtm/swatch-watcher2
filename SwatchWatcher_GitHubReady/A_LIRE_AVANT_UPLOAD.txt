@@ -1,0 +1,12 @@
+IMPORTANT
+
+1. Dézippe ce fichier.
+2. Entre dans le dossier SwatchWatcher_GitHubReady.
+3. Envoie le CONTENU du dossier sur GitHub, pas le ZIP.
+4. À la racine GitHub tu dois voir :
+   - app
+   - .github
+   - build.gradle
+   - settings.gradle
+   - README.md
+5. Dans GitHub, va ensuite dans Actions > Build Android APK > Run workflow.
